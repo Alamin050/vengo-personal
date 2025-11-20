@@ -43,19 +43,19 @@ export default function Signup() {
   };
 
   return (
-    <div className="min-h-screen bg-background-dark flex flex-col items-center justify-center px-6">
+    <div className="min-h-screen gap-5 bg-background-dark flex flex-col items-center justify-center px-6">
       {/* Title */}
-      <h1 className="text-3xl font-bold text-white mb-8">Sign Up or Log in</h1>
+      <h1 className="text-4xl font-extrabold text-white mb-10">Sign Up or Log in</h1>
 
       {/* Error Message */}
       {error && (
-        <div className="w-full max-w-sm mb-4 p-3 bg-red-500/10 border border-red-500 rounded-lg">
+        <div className="w-full max-w-sm mb-6 p-4 bg-red-500/10 border border-red-500 rounded-xl">
           <p className="text-red-500 text-sm text-center">{error}</p>
         </div>
       )}
-
+{/* space-y-4 */}
       {/* Signup Form */}
-      <form onSubmit={handleSubmit} className="w-full max-w-sm space-y-4">
+      <form onSubmit={handleSubmit} className="w-full max-w-sm flex flex-col gap-5 mb-6 text-center">
         <input
           type="email"
           name="email"
@@ -63,7 +63,7 @@ export default function Signup() {
           value={formData.email}
           onChange={handleChange}
           required
-          className="w-full px-4 py-3 bg-gray-200 text-gray-800 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-purple"
+           className="w-full h-10 p-[15px] py-4 bg-gray-200 text-gray-800 rounded-xl focus:outline-none focus:ring-2 focus:ring-primary-purple"
         />
 
         <input
@@ -73,12 +73,12 @@ export default function Signup() {
           value={formData.password}
           onChange={handleChange}
           required
-          className="w-full px-4 py-3 bg-gray-200 text-gray-800 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-purple"
+          className="w-full h-10 px-5 py-4 bg-gray-200 text-gray-800 rounded-xl focus:outline-none focus:ring-2 focus:ring-primary-purple"
         />
 
         <button
           type="submit"
-          className="gradient-button w-full py-3 rounded-lg text-white font-semibold"
+          className="gradient-button w-full h-10 py-3 rounded-lg text-white font-semibold"
         >
           Sign Up or Log In
         </button>
@@ -94,7 +94,7 @@ export default function Signup() {
       {/* Google Signup */}
       <button
         onClick={handleGoogleSignup}
-        className="w-full max-w-sm py-3 bg-white text-gray-800 rounded-lg font-semibold flex items-center justify-center gap-3 hover:bg-gray-100 transition-colors"
+        className="w-full max-w-sm py-4 bg-white text-gray-800 rounded-lg font-semibold flex items-center justify-center gap-3 hover:bg-gray-100 transition-colors"
       >
         <svg className="w-5 h-5" viewBox="0 0 24 24">
           <path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/>

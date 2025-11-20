@@ -1,9 +1,9 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
   content: [
-    "./pages/**/*.{js,jsx}",
-    "./components/**/*.{js,jsx}",
-    "./app/**/*.{js,jsx}",
+    "./pages/**/*.{js,jsx,ts,tsx}",
+    "./components/**/*.{js,jsx,ts,tsx}",
+    "./app/**/*.{js,jsx,ts,tsx}",
   ],
 
   theme: {
@@ -11,7 +11,7 @@ module.exports = {
       colors: {
         // VENGO Color System
         primary: {
-          purple: "#8B5CF6",   // usable as text-primary-purple, bg-primary-purple
+          purple: "#8B5CF6",
           pink: "#EC4899",
         },
         background: {

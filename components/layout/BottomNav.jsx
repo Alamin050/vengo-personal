@@ -1,22 +1,24 @@
 import Link from 'next/link';
 import { useRouter } from 'next/router';
 import { 
-  HiHome, 
-  HiShoppingCart, 
+  HiHome,  
   HiCalendar, 
   HiLocationMarker, 
   HiCog 
 } from 'react-icons/hi';
+import { BsCart2 } from "react-icons/bs";
+import { PiHouseLight, PiCalendarBlankThin, PiGearLight, PiShoppingCartLight } from "react-icons/pi";
+import { CiLocationOn } from "react-icons/ci";
 
 export default function BottomNav() {
   const router = useRouter();
 
   const navItems = [
-    { name: 'Home', path: '/home', icon: HiHome },
-    { name: 'Marketplace', path: '/marketplace', icon: HiShoppingCart },
-    { name: 'Events', path: '/events', icon: HiCalendar },
-    { name: 'Nearby', path: '/nearby', icon: HiLocationMarker },
-    { name: 'Settings', path: '/settings', icon: HiCog },
+    { name: 'Home', path: '/home', icon: PiHouseLight },
+    { name: 'Marketplace', path: '/marketplace', icon: PiShoppingCartLight },
+    { name: 'Events', path: '/events', icon: PiCalendarBlankThin },
+    { name: 'Nearby', path: '/nearby', icon: CiLocationOn },
+    { name: 'Settings', path: '/settings', icon: PiGearLight },
   ];
 
   return (
@@ -42,7 +44,7 @@ export default function BottomNav() {
               <span
                 className={`text-xs transition-colors ${
                   isActive
-                    ? 'text-primary-purple font-semibold'
+                    ? 'font-semibold'
                     : 'text-gray-400'
                 }`}
               >
